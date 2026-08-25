@@ -4,7 +4,7 @@
 
 - Jeremiah Shadamoro
 - Ojo Covenant
-- A
+- Raji Amoto
 - [Name 4]
 - [Name 5]
 
